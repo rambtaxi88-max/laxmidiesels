@@ -164,19 +164,25 @@ width: 1px;
 }
 
 .quote-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 16px 22px;
-  color: #ffffff;
-  background: #164b98;
-  border-radius: 13px;
-  text-decoration: none;
-  font-size: 16px;
-  font-weight: 600;
-  white-space: nowrap;
-  transition: 0.3s ease;
+      background: #0d47a1;
+    color: #fff;
+    border-radius: 0;
+    padding: 14px 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s;
+    background-color: #0d47a1;
+    color: #ffffff;
+    border: 1px solid #0d47a1;
+    transition: all 0.25s ease-in-out;
+    background-color: #0d47a1;
+    color: #ffffff;
+    border: 1px solid #0d47a1;
+    transition: all 0.25s ease-in-out;
+    color: #fff;
+    padding: 14px 27px;
+    border-radius: 0;
+    transition: .3s;
 }
 
 .quote-btn:hover {

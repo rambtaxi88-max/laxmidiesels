@@ -138,14 +138,11 @@ a {
 }
 
 .hero-content h1 {
-font-size: 3.25rem; 
- font-size: 3.25rem; 
+    font-size: 2.25rem;
     line-height: 1.1;
-    letter-spacing: -.5px;
-  
+    
     line-height: 1.08;
-
-    letter-spacing: -2px;
+  
 }
 
 .hero-content h1 span {
@@ -158,7 +155,8 @@ font-size: 3.25rem;
   max-width: 560px;
   font-size: 16px;
   line-height: 1.6;
-  margin: 25px 0 32px;
+  margin: 25px 0 32px;    line-height: 1.6;
+    max-width: 550px;
 }
 
 .orange-btn {
@@ -266,12 +264,12 @@ color:#0d47a1
   display: flex;
   align-items: end;
   justify-content: space-between;
-  margin-bottom: 42px;
+ margin-bottom: 12px;
   gap: 20px;
 }
 
 .section-heading h2 {
-  font-size: clamp(30px, 4vw, 44px);
+  font-size: 2.25rem;
 
   margin: 0;color:#0d47a1
 }
@@ -418,8 +416,10 @@ font-size: 16px;
 }
 
 .why-vayu h2 {
-  font-size: clamp(30px, 4vw, 44px);
-  line-height: 1.3;
+     font-size: 2.25rem;
+    line-height: 1.1;
+
+    line-height: 1.08;
 
 }
 
@@ -429,10 +429,12 @@ font-size: 16px;
 }
 
 .why-vayu > .container > .row > .col-lg-6 > p {
-  color: #fff;
-  line-height: 1.9;
-  font-size: 14px;
-  margin: 20px 0 30px;
+ color: #ffffff;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 550px;
+    margin-bottom: 30px;
+    margin: 0px 0 12px;
 }
 
 .advantage-item {
@@ -455,7 +457,7 @@ font-size: 16px;
 
 .advantage-item p {
   color: #fff;
-  font-size: 13px;
+  font-size: 16px;
   margin: 0;
 }
 
