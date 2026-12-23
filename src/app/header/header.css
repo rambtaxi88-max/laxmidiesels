@@ -182,7 +182,7 @@ width: 1px;
     color: #fff;
     padding: 14px 27px;
     border-radius: 0;
-    transition: .3s;
+    transition: .3s;text-decoration: none;
 }
 
 .quote-btn:hover {
