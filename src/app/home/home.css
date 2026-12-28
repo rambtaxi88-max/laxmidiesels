@@ -1,14 +1,14 @@
 /* Color Helpers & Fonts */
 .text-navy {
-  color: #0d47a1 !important;
+  color: #153b5b !important;
 }
 
 .text-green {
-  color: #2e7d32 !important;
+  color: #278342 !important;
 }
 
 .text-orange {
-  color: #0d47a1  !important;
+  color: #153b5b  !important;
 }
 
 .bg-navy {
@@ -26,7 +26,7 @@
 
 /* Typography Customizations */
 .subtitle-text {
-  color: #2e7d32;
+  color: #278342;
   font-size: 0.85rem;
   letter-spacing: 2px;
 }
@@ -60,13 +60,13 @@ color: #343434;
 
 /* Buttons Styling */
 .btn-navy {
-  background-color: #0d47a1;
+  background-color: #153b5b;
   color: #ffffff;
-  border: 1px solid #0d47a1;
+  border: 1px solid #153b5b;
   transition: all 0.25s ease-in-out;
-  background-color: #0d47a1;
+  background-color: #153b5b;
     color: #ffffff;
-    border: 1px solid #0d47a1;
+    border: 1px solid #153b5b;
     transition: all 0.25s ease-in-out;
     color: #fff;
     padding: 14px 27px;
@@ -76,7 +76,7 @@ color: #343434;
 }
 
 .btn-navy:hover {
-  background-color: #0a3880;
+  background-color: #153b5b;
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(13, 71, 161, 0.25);
 }
@@ -157,13 +157,13 @@ color: #343434;
 
 /* Container & Section */
 .compressor-hero-section {
-  min-height: 500px;
+  min-height: 450px;
   background-color: #2e7d32;
 }
 
 /* Left Panel Styling */
 .hero-left-panel {
-  background-color: #2e7d32;
+  background-color: #f36f21;
   color: #ffffff;
   min-height: 480px;
   padding-bottom: 5rem !important; /* Prevents text collision with controls overlay */
@@ -174,7 +174,7 @@ color: #343434;
 
 /* Custom CTA Button */
 .btn-primary-custom {
-  background-color: #0d47a1;
+  background-color: #153b5b;
   color: #ffffff;
   border: none;
   
@@ -182,13 +182,13 @@ color: #343434;
   border-radius: 2px;
   text-decoration: none;
   transition: background-color 0.2s ease-in-out;
-  background-color: #0d47a1;
+  background-color: #153b5b;
     color: #ffffff;
-    border: 1px solid #0d47a1;
+    border: 1px solid #153b5b;
     transition: all 0.25s ease-in-out;
-    background-color: #0d47a1;
+    background-color: #153b5b;
     color: #ffffff;
-    border: 1px solid #0d47a1;
+    border: 1px solid #153b5b;
     transition: all 0.25s ease-in-out;
     color: #fff;
     padding: 14px 27px;
@@ -197,7 +197,7 @@ color: #343434;
 }
 
 .btn-primary-custom:hover {
-  background-color: #0a3880;
+  background-color: #153b5b;
   color: #ffffff;
 }
 
@@ -220,7 +220,7 @@ color: #343434;
   width: 8px !important;
   height: 8px !important;
   border-radius: 2px !important;
-  background-color: #66bb6a !important;
+  background-color: #ffffff  !important;
   border: none !important;
   opacity: 1 !important;
   margin: 0 !important;
@@ -230,7 +230,7 @@ color: #343434;
 
 .slide-indicators .indicator.active {
   width: 14px !important;
-  background-color: #0d47a1  !important;
+  background-color: #153b5b  !important;
 }
 
 /* Custom Navigation Buttons */
@@ -248,11 +248,11 @@ color: #343434;
 }
 
 .prev-btn {
-  background-color: #0d47a1;
+  background-color: #153b5b;
 }
 
 .next-btn {
-  background-color: #0d47a1 ;
+  background-color: #153b5b ;
 }
 
 .nav-btn:hover,
@@ -338,7 +338,7 @@ color: #343434;
 
 /* Icons */
 .card-icon {
-  color: #0d47a1 ;
+  color: #153b5b ;
 }
 
 /* Card Content */
@@ -370,19 +370,19 @@ color: #343434;
   height: 2px;
   bottom: 0;
   left: 0;
-  background-color: #0d47a1 ;
+  background-color: #153b5b ;
   transition: width 0.2s ease;
 }
 
 .read-more-link:hover {
-  color: #0d47a1 ;
+  color: #153b5b ;
 }
 
 /* Scroll To Top Button */
 .scroll-to-top-btn {
   width: 42px;
   height: 42px;
-  background-color: #0d47a1 ;
+  background-color: #153b5b ;
   box-shadow: 0 4px 12px rgba(255, 42, 42, 0.3);
   cursor: pointer;
   z-index: 1000;
@@ -390,7 +390,7 @@ color: #343434;
 }
 
 .scroll-to-top-btn:hover {
-  background-color: #0d47a1 ;
+  background-color: #153b5b ;
   transform: translateY(-2px);
 }
 
@@ -411,7 +411,7 @@ color: #343434;
 
 .product-cta h2 {
      font-size: 2.25rem;
-  color:#0d47a1;
+  color:#153b5b;
 }
 
 .product-cta p {
@@ -430,7 +430,7 @@ color: #343434;
 }
 
 .vayu-footer h5 {
-  color: #ff570a;
+  color: #ffffff;
   font-size: 15px;
   font-weight: 700;
   margin-bottom: 22px;
@@ -467,10 +467,10 @@ color: #343434;
 
 .orange-btn {
     background: #fff;
-    color: #0d47a1;
+    color: #153b5b;
     border-radius: 0;
     padding: 15px 28px;
-    border: 1px solid #0d47a1;
+    border: 1px solid #153b5b;
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 1px;
