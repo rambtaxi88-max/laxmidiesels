@@ -87,23 +87,23 @@ a {
 }
 
 .breadcrumb-custom {
-  color: #0d47a1;
+  color: #153b5b;
   font-size: 13px;
   margin-bottom: 35px;
 }
 
 .breadcrumb-custom a {
-  color: #0d47a1;
+  color: #153b5b;
 }
 
 .breadcrumb-custom span {
-  color: #0d47a1;
+  color: #153b5b;
   margin: 0 12px;
 }
 
 .orange-label {
   display: inline-block;
-  color: #0d47a1;
+  color: #153b5b;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 3px;
@@ -119,7 +119,7 @@ a {
 
 .hero-content h1 span {
   display: block;
-  color: #2e7d32;
+  color: #278342;
 }
 
 .hero-content p {
@@ -137,7 +137,7 @@ a {
 }
 
 .orange-btn {
-  background: #2e7d32;
+  background: #278342;
   color: #fff;
   border-radius: 0;
   padding: 14px 25px;
@@ -148,13 +148,13 @@ a {
 }
 
 .orange-btn:hover {
-  background: #3564ab;
+  background: #153b5b;
   color: #ffffff;
 }
 
 .outline-btn {
-  border: 1px solid #0d47a1;
-  color: #0d47a1;
+  border: 1px solid #153b5b;
+  color: #153b5b;
   border-radius: 0;
   padding: 14px 25px;
   font-size: 12px;
@@ -163,8 +163,8 @@ a {
 }
 
 .outline-btn:hover {
-  border-color: #0d47a1;
-  background: #0d47a1;
+  border-color: #153b5b;
+  background: #153b5b;
   color: #fff;
 }
 
@@ -186,7 +186,7 @@ a {
   position: absolute;
   bottom: 20px;
   left: 20px;
-  background: #2e7d32;
+  background: #278342;
   padding: 14px 18px;
   font-size: 10px;
   letter-spacing: 1.5px;
@@ -218,7 +218,7 @@ a {
 
 .section-title span {
   display: block;
-  color: #0d47a1;
+  color: #153b5b;
 }
 
 .section-description {
@@ -244,11 +244,11 @@ a {
 
 .section-heading h2 {
   font-size: 43px;
-  font-weight: 800;color: #2e7d32;
+  font-weight: 800;color: #278342;
 }
 
 .section-heading h2 span {
-  color: #3564ab;
+  color: #153b5b;
 }
 
 .section-heading p {
@@ -259,15 +259,15 @@ a {
 .service-card {
   height: 100%;
   padding: 30px;
-  background: #2e7d32;
-  border: 1px solid #5ba65f;
+  background: #278342;
+  border: 1px solid #278342;
   transition: .35s;
 }
 
 .service-card:hover {
   transform: translateY(-8px);
   border-color: #fff;
-  background: #3564ab;
+  background: #153b5b;
 }
 
 .service-card-top {
@@ -290,7 +290,7 @@ a {
   align-items: center;
   justify-content: center;
      background: #ffffff;
-    color: #2e7d32;
+    color: #278342;
   font-size: 29px;
 }
 
@@ -421,13 +421,13 @@ color: #c6c4c4;
 }
 
 .why-card:hover {
-  border-color: #0d47a1;
+  border-color: #153b5b;
   transform: translateY(-6px);
 }
 
 .why-icon {
   font-size: 38px;
-  color: #2e7d32;
+  color: #278342;
   margin-bottom: 20px;
 }
 
@@ -453,8 +453,8 @@ color: #c6c4c4;
 .process-card {
   height: 100%;
   padding: 25px;
-  background: #0d47a1;
-  border: 1px solid #2e8a34;
+  background: #153b5b;
+  border: 1px solid #153b5b;
   transition: .3s;
 }
 
@@ -503,7 +503,7 @@ color: #c6c4c4;
   align-items: center;
   justify-content: center;
   color: #ff570a;
-  background: #0d47a1;
+  background: #153b5b;
   font-size: 23px;
 }
 
@@ -521,8 +521,8 @@ color: #c6c4c4;
 
 .service-form {
   padding: 40px;
-  background: #0d47a1;
-  border: 1px solid #3a77d3;
+  background: #153b5b;
+  border: 1px solid #153b5b;
 }
 
 .service-form h3 {
@@ -557,7 +557,7 @@ color: #c6c4c4;
 
 .service-form .form-control:focus,
 .service-form .form-select:focus {
-  border-color: #5ba65f;
+  border-color: #278342;
 }
 
 .service-form .form-control::placeholder {
