@@ -667,12 +667,7 @@ font-size: 16px;
     text-decoration: none;
 }
 
-.btn-add-cart:hover,
-.btn-add-cart:focus {
-  background-color: #2e7d32;
-  border-color: #2e7d32;
-  color: #ffffff;
-}
+
 
 .custom-pagination .page-item {
   margin: 0 3px;
@@ -870,16 +865,10 @@ font-size: 16px;
 
 /* Explore button */
 .fireball-card .btn-add-cart {
-  transition: all .35s ease;  background: #278342;
-  border-color: #278342;
+
 }
 
-.fireball-card:hover .btn-add-cart {
-  background: #278342;
-  border-color: #278342;
-  transform: translateY(-3px);
-  box-shadow: 0 6px 15px rgba(39, 131, 66, .25);
-}
+
 /* PRODUCT CARD ANIMATION - ALL PRODUCTS */
 
 .product-card {
