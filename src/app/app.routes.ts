@@ -14,6 +14,8 @@ import { AutomaticFirePlantExtinguisher } from './automatic-fire-plant-extinguis
 import { AutomaticFireballBall } from './automatic-fireball-ball/automatic-fireball-ball';
 import { AirCompressorRadiatorCooler } from './air-compressor-radiator-cooler/air-compressor-radiator-cooler';
 import { IndustrialCompressorOilCooler } from './industrial-compressor-oil-cooler/industrial-compressor-oil-cooler';
+import { HydraulicOilCooler } from './hydraulic-oil-cooler/hydraulic-oil-cooler';
+import { AluminiumFinHeatExchanger } from './aluminium-fin-heat-exchanger/aluminium-fin-heat-exchanger';
 
 export const routes: Routes = [
 {    path:'header',component:Header},
@@ -31,6 +33,8 @@ export const routes: Routes = [
 {path:'automatic-fire-plant-extinguisher',component:AutomaticFirePlantExtinguisher},
 {path:'automatic-fireball-ball',component:AutomaticFireballBall},
 {path:'air-compressor-radiator-cooler',component:AirCompressorRadiatorCooler},
-{path:'industrial-compressor-oil-cooler',component:IndustrialCompressorOilCooler}
+{path:'industrial-compressor-oil-cooler',component:IndustrialCompressorOilCooler},
+{path:'hydraulic-oil-cooler',component:HydraulicOilCooler},
+{path:'aluminium-fin-heat-exchanger',component:AluminiumFinHeatExchanger},
 ]
 
