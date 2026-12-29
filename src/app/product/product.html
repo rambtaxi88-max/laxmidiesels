@@ -22,7 +22,7 @@
         engineered for performance, efficiency and reliability.
       </p>
 
-      <a href="#products" class="btn orange-btn">
+      <a (click)="scrollToProductView()"  class="btn orange-btn">
         EXPLORE PRODUCTS <span>↘</span>
       </a>
     </div>
@@ -36,7 +36,7 @@
 
 
 
-<section class="products-section py-4 py-md-5">
+<section class="products-section py-4 py-md-5"   id="product-view">
   <div class="container">
 
 <div class="section-heading">
@@ -49,9 +49,10 @@
       <div class="col-12">
         <h5 class="text-black">Fire Extinguishers</h5>
       </div>
+
       
       <!-- Card 1 -->
-      <div class="col-12 col-sm-6 col-lg-3 mt-0">
+      <div class="col-12 col-sm-6 col-lg-3 mt-0"  >
         <div class="card product-card h-100" >
           <div class="product-img-wrapper">
             <img src="FIRE-PUMP.jpg" class="img-fluid" alt="High-Torque Generator Motor GM-HT300">

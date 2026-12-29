@@ -848,7 +848,20 @@ font-size: 16px;
   transition: left .7s ease;
   pointer-events: none;
 }
+:host {
+  display: block;
+  scroll-behavior: smooth;
+}
 
+#products {
+  scroll-margin-top: 90px;
+}html {
+  scroll-behavior: smooth;
+}
+
+#product-view {
+  scroll-margin-top: 90px;
+}
 .fireball-card:hover .product-img-wrapper::after {
   left: 150%;
 }
