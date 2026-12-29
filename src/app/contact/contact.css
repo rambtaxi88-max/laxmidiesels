@@ -743,3 +743,56 @@ color: #c6c4c4;
     font-size: 15px;
   }
 }
+
+
+/* OFFICE ADDRESS */
+
+.address-info {
+  align-items: flex-start;
+  padding: 18px;
+  background: #f5f7f9;
+  border-left: 3px solid #278342;
+  transition: .3s ease;
+}
+
+.address-info:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .08);
+}
+
+.address-info .contact-info-icon {
+  flex-shrink: 0;
+  background: #278342;
+  color: #fff;
+}
+
+.address-info h5 {
+  color: #153b5b;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.address-info p {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.address-info a {
+  display: inline-block;
+  margin-top: 8px;
+  color: #278342;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.address-info a:hover {
+  color: #153b5b;
+}
+
+@media (max-width: 767px) {
+  .address-info {
+    padding: 15px;
+  }
+}
+

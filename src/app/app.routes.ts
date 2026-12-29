@@ -16,6 +16,13 @@ import { AirCompressorRadiatorCooler } from './air-compressor-radiator-cooler/ai
 import { IndustrialCompressorOilCooler } from './industrial-compressor-oil-cooler/industrial-compressor-oil-cooler';
 import { HydraulicOilCooler } from './hydraulic-oil-cooler/hydraulic-oil-cooler';
 import { AluminiumFinHeatExchanger } from './aluminium-fin-heat-exchanger/aluminium-fin-heat-exchanger';
+import { CopperFinnedHeatExchanger } from './copper-finned-heat-exchanger/copper-finned-heat-exchanger';
+import { ThreeCopperFinnedHeatExchangers } from './three-copper-finned-heat-exchangers/three-copper-finned-heat-exchangers';
+import { CompressorCoolingRadiator } from './compressor-cooling-radiator/compressor-cooling-radiator';
+import { IndustrialFilterCartridgeCluster } from './industrial-filter-cartridge-cluster/industrial-filter-cartridge-cluster';
+import { ColourfulFilterCartridgeCollection } from './colourful-filter-cartridge-collection/colourful-filter-cartridge-collection';
+import { ColourfulIndustrialFilterCartridgeCollection } from './colourful-industrial-filter-cartridge-collection/colourful-industrial-filter-cartridge-collection';
+import { IndustrialMetalFilterCartridgeCollection } from './industrial-metal-filter-cartridge-collection/industrial-metal-filter-cartridge-collection';
 
 export const routes: Routes = [
 {    path:'header',component:Header},
@@ -36,5 +43,13 @@ export const routes: Routes = [
 {path:'industrial-compressor-oil-cooler',component:IndustrialCompressorOilCooler},
 {path:'hydraulic-oil-cooler',component:HydraulicOilCooler},
 {path:'aluminium-fin-heat-exchanger',component:AluminiumFinHeatExchanger},
+{path:'copper-finned-heat-exchanger',component:CopperFinnedHeatExchanger},
+{path:'three-copper-finned-heat-exchangers',component:ThreeCopperFinnedHeatExchangers},
+{path:'compressor-cooling-radiator',component:CompressorCoolingRadiator},
+{path:'industrial-filter-cartridge-cluster',component:IndustrialFilterCartridgeCluster},
+{path:'colourful-filter-cartridge-collection',component:ColourfulFilterCartridgeCollection},
+{path:'colourful-industrial-filter-cartridge-collection',component:ColourfulIndustrialFilterCartridgeCollection},
+{path:'industrial-metal-filter-cartridge-collection',component:IndustrialMetalFilterCartridgeCollection}
+
 ]
 
