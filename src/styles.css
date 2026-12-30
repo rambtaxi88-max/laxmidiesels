@@ -2,6 +2,8 @@
 /* 1. Import Poppins at the top of your CSS file */
 @import url('https://googleapis.com');
 
+@import url('https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css');
+
 /* 2. Apply it globally to the whole page */
 body {
   font-family: 'Poppins', sans-serif !important;
