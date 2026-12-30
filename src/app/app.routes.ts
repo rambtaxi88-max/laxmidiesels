@@ -23,6 +23,13 @@ import { IndustrialFilterCartridgeCluster } from './industrial-filter-cartridge-
 import { ColourfulFilterCartridgeCollection } from './colourful-filter-cartridge-collection/colourful-filter-cartridge-collection';
 import { ColourfulIndustrialFilterCartridgeCollection } from './colourful-industrial-filter-cartridge-collection/colourful-industrial-filter-cartridge-collection';
 import { IndustrialMetalFilterCartridgeCollection } from './industrial-metal-filter-cartridge-collection/industrial-metal-filter-cartridge-collection';
+import { IndustrialAirFilterCollection } from './industrial-air-filter-collection/industrial-air-filter-collection';
+import { IndustrialFilterCollectionDisplay } from './industrial-filter-collection-display/industrial-filter-collection-display';
+import { IndustrialFilterCollectionIsolated } from './industrial-filter-collection-isolated/industrial-filter-collection-isolated';
+import { ClusteredCylindricalAirFilters } from './clustered-cylindrical-air-filters/clustered-cylindrical-air-filters';
+import { IndustrialFilterCollectiononTransparentBackground } from './industrial-filter-collectionon-transparent-background/industrial-filter-collectionon-transparent-background';
+import { IndustrialOilandCartridgeFilters } from './industrial-oiland-cartridge-filters/industrial-oiland-cartridge-filters';
+import { CylindricalAirFiltersCollection } from './cylindrical-air-filters-collection/cylindrical-air-filters-collection';
 
 export const routes: Routes = [
 {    path:'header',component:Header},
@@ -49,7 +56,13 @@ export const routes: Routes = [
 {path:'industrial-filter-cartridge-cluster',component:IndustrialFilterCartridgeCluster},
 {path:'colourful-filter-cartridge-collection',component:ColourfulFilterCartridgeCollection},
 {path:'colourful-industrial-filter-cartridge-collection',component:ColourfulIndustrialFilterCartridgeCollection},
-{path:'industrial-metal-filter-cartridge-collection',component:IndustrialMetalFilterCartridgeCollection}
-
+{path:'industrial-metal-filter-cartridge-collection',component:IndustrialMetalFilterCartridgeCollection},
+{path:'industrial-air-filter-collection',component:IndustrialAirFilterCollection},
+{path:'industrial-filter-collection-display',component:IndustrialFilterCollectionDisplay},
+{path:'industrial-filter-collection-isolated',component:IndustrialFilterCollectionIsolated},
+{path:'clustered-cylindrical-air-filters',component:ClusteredCylindricalAirFilters},
+{path:'industrial-filter-collection-on-transparent-background',component:IndustrialFilterCollectiononTransparentBackground},
+{path:'industrial-oil-and-cartridge-filters',component:IndustrialOilandCartridgeFilters},
+{path:'cylindrical-air-filters-collection',component:CylindricalAirFiltersCollection},
 ]
 
