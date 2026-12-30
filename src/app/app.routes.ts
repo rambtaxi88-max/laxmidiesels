@@ -30,6 +30,7 @@ import { ClusteredCylindricalAirFilters } from './clustered-cylindrical-air-filt
 import { IndustrialFilterCollectiononTransparentBackground } from './industrial-filter-collectionon-transparent-background/industrial-filter-collectionon-transparent-background';
 import { IndustrialOilandCartridgeFilters } from './industrial-oiland-cartridge-filters/industrial-oiland-cartridge-filters';
 import { CylindricalAirFiltersCollection } from './cylindrical-air-filters-collection/cylindrical-air-filters-collection';
+import { PrivacyPolicy } from './privacy-policy/privacy-policy';
 
 export const routes: Routes = [
 {    path:'header',component:Header},
@@ -64,5 +65,6 @@ export const routes: Routes = [
 {path:'industrial-filter-collection-on-transparent-background',component:IndustrialFilterCollectiononTransparentBackground},
 {path:'industrial-oil-and-cartridge-filters',component:IndustrialOilandCartridgeFilters},
 {path:'cylindrical-air-filters-collection',component:CylindricalAirFiltersCollection},
+{path:'privacy-policy',component:PrivacyPolicy},
 ]
 
