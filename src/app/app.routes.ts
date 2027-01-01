@@ -32,6 +32,7 @@ import { IndustrialOilandCartridgeFilters } from './industrial-oiland-cartridge-
 import { CylindricalAirFiltersCollection } from './cylindrical-air-filters-collection/cylindrical-air-filters-collection';
 import { PrivacyPolicy } from './privacy-policy/privacy-policy';
 import { IndustrialAirCompressorFilterElements } from './industrial-air-compressor-filter-elements/industrial-air-compressor-filter-elements';
+import { SpinOnEngineOilFilters } from './spin-on-engine-oil-filters/spin-on-engine-oil-filters';
 
 export const routes: Routes = [
 {    path:'header',component:Header},
@@ -67,6 +68,7 @@ export const routes: Routes = [
 {path:'industrial-oil-and-cartridge-filters',component:IndustrialOilandCartridgeFilters},
 {path:'cylindrical-air-filters-collection',component:CylindricalAirFiltersCollection},
 {path:'privacy-policy',component:PrivacyPolicy},
-{path:'industrial-air-compressor-filter-elements',component:IndustrialAirCompressorFilterElements}
+{path:'industrial-air-compressor-filter-elements',component:IndustrialAirCompressorFilterElements},
+{path:'spin-on-engine-oil-filters',component:SpinOnEngineOilFilters},
 ]
 

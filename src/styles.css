@@ -69,6 +69,7 @@ h1 {
   padding: 35px;
   object-fit: contain;
   transition: transform .5s ease;
+  /* background: #f5f7f9; */
 }
 
 .product-main-image:hover img {
