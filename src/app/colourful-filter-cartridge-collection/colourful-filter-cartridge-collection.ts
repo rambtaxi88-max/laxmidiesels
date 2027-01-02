@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [],
   selector: 'app-colourful-filter-cartridge-collection',
-  styleUrl: './colourful-filter-cartridge-collection.css',
+  standalone: true,
+  imports: [RouterLink],
   templateUrl: './colourful-filter-cartridge-collection.html',
+  styleUrl: './colourful-filter-cartridge-collection.css',
 })
 export class ColourfulFilterCartridgeCollection {}
